@@ -1,0 +1,29 @@
+name: Test token referenced via environment variable
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - id: action
+        uses: .
+        env:
+          MY_AUTOMERGE_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          token: '$MY_AUTOMERGE_TOKEN'
+          merge-queue: 'not-a-valid-mode'
+          semver-filter: 'patch'
+          ignored-dependencies: 'lodash'
+          retry-delay-ms: '100'
+      - name: Assert success with zero outputs
+        env:
+          MERGED: ${{ steps.action.outputs.merged-pr-count }}
+          QUEUED: ${{ steps.action.outputs.queued-pr-count }}
+          OUTCOME: ${{ steps.action.outcome }}
+        run: |
+          echo "outcome: $OUTCOME merged: $MERGED queued: $QUEUED"
+          if [ "$OUTCOME" != "success" ]; then echo "FAIL: expected success"; exit 1; fi
+          if [ "$MERGED" != "0" ]; then echo "FAIL: expected merged-pr-count 0"; exit 1; fi
+          if [ "$QUEUED" != "0" ]; then echo "FAIL: expected queued-pr-count 0"; exit 1; fi
+          echo "PASS"
