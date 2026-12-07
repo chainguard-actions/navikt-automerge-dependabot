@@ -15,6 +15,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.6.0 | [`v1.6.0`](https://github.com/chainguard-actions/navikt-automerge-dependabot/tree/v1.6.0) | [`09f5db3`](https://github.com/navikt/automerge-dependabot/commit/09f5db3dd1413c6de20825c6b6c3e1cb682c92de) | [`HARDENING.md`](https://github.com/chainguard-actions/navikt-automerge-dependabot/blob/v1.6.0/HARDENING.md) |
 | v1.7.0 | [`v1.7.0`](https://github.com/chainguard-actions/navikt-automerge-dependabot/tree/v1.7.0) | [`2c57e8f`](https://github.com/navikt/automerge-dependabot/commit/2c57e8fdb262ad558901e1242c89b19346e3a7a1) | [`HARDENING.md`](https://github.com/chainguard-actions/navikt-automerge-dependabot/blob/v1.7.0/HARDENING.md) |
 | v1.8.0 | [`v1.8.0`](https://github.com/chainguard-actions/navikt-automerge-dependabot/tree/v1.8.0) | [`69852d2`](https://github.com/navikt/automerge-dependabot/commit/69852d2204654904759e85f88f4a45bbf8854905) | [`HARDENING.md`](https://github.com/chainguard-actions/navikt-automerge-dependabot/blob/v1.8.0/HARDENING.md) |
+| v1.9.0 | [`v1.9.0`](https://github.com/chainguard-actions/navikt-automerge-dependabot/tree/v1.9.0) | [`434c06d`](https://github.com/navikt/automerge-dependabot/commit/434c06dd970b2ff10de176a1eb50cab0614afe3f) | [`HARDENING.md`](https://github.com/chainguard-actions/navikt-automerge-dependabot/blob/v1.9.0/HARDENING.md) |
 
 ## Privacy
 
