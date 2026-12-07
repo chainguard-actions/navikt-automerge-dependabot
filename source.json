@@ -1,6 +1,16 @@
 {
   "owner": "navikt",
   "repo": "automerge-dependabot",
-  "version": "",
-  "url": "https://github.com/navikt/automerge-dependabot"
+  "version": "v1.9.0",
+  "commit_sha": "434c06dd970b2ff10de176a1eb50cab0614afe3f",
+  "url": "https://github.com/navikt/automerge-dependabot",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/navikt/automerge-dependabot/v1.9.0/sha256-ef0bb89ba95ef678f2fa23c9a65c4a6aca45f49ee21b965b3116eb2e3a277450.tar.gz",
+    "sha256": "ef0bb89ba95ef678f2fa23c9a65c4a6aca45f49ee21b965b3116eb2e3a277450",
+    "size_bytes": 817822
+  }
 }
